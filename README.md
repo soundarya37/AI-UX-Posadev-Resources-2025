@@ -8,7 +8,7 @@ This canvas was presented as part of the Posadev 2025 talk:
 ---
 
 ## 📄 Download the Canvas
-[➡️ Click here to download the PDF](https://github.com/soundarya37/posadev2025-ai-ux-canvas/raw/main/AI-UX-Audit-Canvas.pdf)
+[➡️ Click here to download the PDF](https://github.com/soundarya37/AI-UX-Posadev-Resources-2025/blob/main/AI-UX%20Product%20Audit%20Canvas.pdf)
 
 Use this checklist to assess your AI experience across:
 - **Transparency** – Can users see why AI made a decision?  
